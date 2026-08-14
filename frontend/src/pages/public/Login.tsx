@@ -15,7 +15,7 @@ export default function Login() {
     setError("");
     try {
       const tokens = await authApi.login({ email, password });
-      const me = await (await import("@/api/auth.api")).authApi.me();
+      const me = await authApi.me();
       setSession(me, tokens);
       navigate("/dashboard");
     } catch {
