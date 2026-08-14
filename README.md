@@ -84,9 +84,18 @@ La clé reste **exclusivement côté serveur** — le frontend appelle `/api/ai/
 |------|---------|------|
 | 1 | Architecture & schéma BDD | ✅ |
 | 2 | Scaffold + base de données (modèles + migrations) | ✅ |
-| 3–4 | Backend core + Authentification | ⏳ |
-| 5–6 | Onboarding + Dashboard | ⏳ |
-| 7–20 | Modules métier, IA, back office, tests, docs | ⏳ |
+| 3–4 | Backend core + Authentification (JWT, email, reset, RBAC) | ✅ |
+| 5–6 | Onboarding + Dashboard (graphiques) | ✅ |
+| 7–9 | Exercices, programmes personnalisés, séances | ✅ |
+| 10 | Nutrition (aliments, repas, macros, analyse photo) | ✅ |
+| 11 | Suivi de progression (poids, mensurations) | ✅ |
+| 12–13 | Assistant IA + analyse de repas (OpenAI, isolé) | ✅ |
+| 14 | Notifications + recommandations | ✅ |
+| 15 | Back office administrateur | ✅ |
+| 16–17 | Sécurité + tests (10 tests backend) | ✅ |
+| 18–20 | Optimisation, documentation, déploiement | ✅ |
+
+Toutes les fonctionnalités passent par l'API REST et sont persistées en base.
 
 ## Tests
 
