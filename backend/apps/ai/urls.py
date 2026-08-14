@@ -1,5 +1,11 @@
-"""Routes de l'app ai. Les vues seront ajoutées dans les phases suivantes."""
+from django.urls import path
 from rest_framework.routers import DefaultRouter
 
+from .views import ChatView, ConversationViewSet
+
 router = DefaultRouter()
-urlpatterns = router.urls
+router.register("ai/conversations", ConversationViewSet, basename="aiconversation")
+
+urlpatterns = [
+    path("ai/chat/", ChatView.as_view(), name="ai_chat"),
+] + router.urls

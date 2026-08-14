@@ -1,5 +1,6 @@
-"""Routes de l'app recommendations. Les vues seront ajoutées dans les phases suivantes."""
 from rest_framework.routers import DefaultRouter
+from .views import RecommendationViewSet
 
 router = DefaultRouter()
+router.register("recommendations", RecommendationViewSet, basename="recommendation")
 urlpatterns = router.urls

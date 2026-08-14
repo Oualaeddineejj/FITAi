@@ -1,5 +1,9 @@
-"""Routes de l'app profiles. Les vues seront ajoutées dans les phases suivantes."""
-from rest_framework.routers import DefaultRouter
+from django.urls import path
+from .views import DashboardView, FitnessCalcView, OnboardingView, ProfileView
 
-router = DefaultRouter()
-urlpatterns = router.urls
+urlpatterns = [
+    path("profile/", ProfileView.as_view(), name="profile"),
+    path("onboarding/", OnboardingView.as_view(), name="onboarding"),
+    path("fitness/calculate/", FitnessCalcView.as_view(), name="fitness_calculate"),
+    path("dashboard/", DashboardView.as_view(), name="dashboard"),
+]
